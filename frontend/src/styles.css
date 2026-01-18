@@ -1169,3 +1169,8 @@ body {
 #price-impact {
   transition: color 0.2s ease;
 }
+
+.setting-group label {
+  font-weight: 500;
+  color: var(--color-text);
+}
