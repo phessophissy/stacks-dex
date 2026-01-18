@@ -1178,3 +1178,7 @@ body {
 .slippage-btn:hover:not(.active) {
   background: rgba(255, 107, 53, 0.1);
 }
+
+.wallet-modal-content {
+  box-shadow: 0 25px 80px rgba(255, 107, 53, 0.15);
+}
