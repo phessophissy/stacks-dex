@@ -1140,3 +1140,12 @@ body {
   background: linear-gradient(135deg, #0d0d0d 0%, #1a1a2e 50%, #0d0d0d 100%);
   background-attachment: fixed;
 }
+
+.nav-links a {
+  transition: all 0.2s ease;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+}
+.nav-links a:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
