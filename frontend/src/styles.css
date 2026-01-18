@@ -1182,3 +1182,7 @@ body {
 .wallet-modal-content {
   box-shadow: 0 25px 80px rgba(255, 107, 53, 0.15);
 }
+
+.wallet-option:active {
+  transform: scale(0.98);
+}
