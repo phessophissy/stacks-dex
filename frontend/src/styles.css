@@ -1135,3 +1135,8 @@ button:focus-visible {
 .icon-btn:hover {
   box-shadow: var(--glow-accent);
 }
+
+body {
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a1a2e 50%, #0d0d0d 100%);
+  background-attachment: fixed;
+}
