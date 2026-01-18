@@ -1149,3 +1149,11 @@ body {
 .nav-links a:hover {
   background: rgba(255, 107, 53, 0.1);
 }
+
+.token-input-container {
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+.token-input-container:hover {
+  border-color: var(--color-border);
+}
