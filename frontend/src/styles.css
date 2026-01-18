@@ -1131,3 +1131,7 @@ button:focus-visible {
   color: var(--color-text);
   border-color: var(--color-accent);
 }
+
+.icon-btn:hover {
+  box-shadow: var(--glow-accent);
+}
