@@ -1106,3 +1106,8 @@ button:focus-visible {
 .slippage-btn.active {
   box-shadow: var(--glow-primary);
 }
+
+.custom-slippage input:focus,
+.deadline-input input:focus {
+  box-shadow: 0 0 10px rgba(255, 107, 53, 0.2);
+}
