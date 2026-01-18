@@ -12,7 +12,7 @@
   --color-text-secondary: #888;
   --color-text-muted: #666;
   --color-primary: #ff6b35; /* Bitcoin orange */
-  --color-primary-hover: #ff9f2e;
+  --color-primary-hover: #ff8c5a;
   --color-success: #22c55e;
   --color-error: #ef4444;
   --color-warning: #f59e0b;
@@ -951,4 +951,5 @@ body {
 .rotating {
   animation: rotate180 0.3s ease;
 }
+
 
