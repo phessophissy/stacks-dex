@@ -1190,3 +1190,7 @@ body {
 #wc-qr-container img {
   border: 2px solid var(--color-border);
 }
+
+.main {
+  min-height: calc(100vh - 140px);
+}
