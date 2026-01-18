@@ -1186,3 +1186,7 @@ body {
 .wallet-option:active {
   transform: scale(0.98);
 }
+
+#wc-qr-container img {
+  border: 2px solid var(--color-border);
+}
