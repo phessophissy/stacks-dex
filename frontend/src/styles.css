@@ -1123,3 +1123,11 @@ button:focus-visible {
 .btn-primary {
   background: var(--gradient-primary);
 }
+
+.wallet-address {
+  transition: all 0.2s ease;
+}
+.wallet-address:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent);
+}
