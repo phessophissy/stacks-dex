@@ -1086,3 +1086,7 @@ button:focus-visible {
   background: var(--gradient-primary);
   box-shadow: var(--glow-primary);
 }
+
+.status-message.pending {
+  animation: pulse 1.5s ease-in-out infinite;
+}
