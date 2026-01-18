@@ -998,3 +998,7 @@ body {
 .swap-card {
   animation: slideIn 0.3s ease-out;
 }
+
+.btn-swap:not(:disabled):hover {
+  box-shadow: var(--glow-primary);
+}
