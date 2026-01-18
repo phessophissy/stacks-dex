@@ -1194,3 +1194,12 @@ body {
 .main {
   min-height: calc(100vh - 140px);
 }
+
+@media (max-width: 480px) {
+  .swap-card {
+    border-radius: var(--radius-md);
+  }
+  .token-input input {
+    font-size: 1.25rem;
+  }
+}
