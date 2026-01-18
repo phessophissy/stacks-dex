@@ -1002,3 +1002,7 @@ body {
 .btn-swap:not(:disabled):hover {
   box-shadow: var(--glow-primary);
 }
+
+.token-btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
