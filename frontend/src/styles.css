@@ -1165,3 +1165,7 @@ body {
 .swap-details {
   animation: slideIn 0.2s ease-out;
 }
+
+#price-impact {
+  transition: color 0.2s ease;
+}
