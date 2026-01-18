@@ -1094,3 +1094,7 @@ button:focus-visible {
 .status-message.success {
   box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);
 }
+
+.status-message.error {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.3);
+}
