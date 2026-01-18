@@ -1102,3 +1102,7 @@ button:focus-visible {
 .modal-content {
   animation: slideIn 0.3s ease-out;
 }
+
+.slippage-btn.active {
+  box-shadow: var(--glow-primary);
+}
