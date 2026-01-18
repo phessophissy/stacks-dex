@@ -1111,3 +1111,11 @@ button:focus-visible {
 .deadline-input input:focus {
   box-shadow: 0 0 10px rgba(255, 107, 53, 0.2);
 }
+
+.footer {
+  background: var(--color-bg-secondary);
+  transition: opacity 0.2s ease;
+}
+.footer:hover {
+  opacity: 0.8;
+}
