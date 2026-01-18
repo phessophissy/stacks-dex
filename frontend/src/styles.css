@@ -1157,3 +1157,7 @@ body {
 .token-input-container:hover {
   border-color: var(--color-border);
 }
+
+.token-input-container:focus-within {
+  border-color: var(--color-primary);
+}
