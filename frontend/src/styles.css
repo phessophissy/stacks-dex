@@ -990,3 +990,7 @@ body {
   0%, 100% { box-shadow: var(--glow-primary); }
   50% { box-shadow: 0 0 30px rgba(255, 107, 53, 0.6); }
 }
+
+.logo svg {
+  animation: bounce 2s ease-in-out infinite;
+}
