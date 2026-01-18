@@ -1161,3 +1161,7 @@ body {
 .token-input-container:focus-within {
   border-color: var(--color-primary);
 }
+
+.swap-details {
+  animation: slideIn 0.2s ease-out;
+}
