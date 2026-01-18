@@ -16,6 +16,8 @@
   --color-success: #22c55e;
   --color-error: #ef4444;
   --color-warning: #f59e0b;
+  --color-accent: #00d4aa;
+  --color-accent-hover: #00f5c4;
   
   /* Typography */
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
@@ -951,5 +953,6 @@ body {
 .rotating {
   animation: rotate180 0.3s ease;
 }
+
 
 
