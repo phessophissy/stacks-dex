@@ -1,3 +1,9 @@
+/*
+ * ===========================================
+ * STACKS DEX - Enhanced Frontend Styles
+ * Version 2.0 - Performance & UX Improvements
+ * ===========================================
+ */
 /* ============================================================================
    STACKS DEX - Styles
    ============================================================================ */
@@ -11,11 +17,13 @@
   --color-text: #ffffff;
   --color-text-secondary: #888;
   --color-text-muted: #666;
-  --color-primary: #f7931a; /* Bitcoin orange */
-  --color-primary-hover: #ff9f2e;
+  --color-primary: #ff6b35; /* Bitcoin orange */
+  --color-primary-hover: #ff8c5a;
   --color-success: #22c55e;
   --color-error: #ef4444;
   --color-warning: #f59e0b;
+  --color-accent: #00d4aa;
+  --color-accent-hover: #00f5c4;
   
   /* Typography */
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
@@ -33,11 +41,17 @@
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-full: 9999px;
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 100%);
+  --gradient-accent: linear-gradient(135deg, #00d4aa 0%, #00f5c4 100%);
   
   /* Shadows */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+  /* Glows */
+  --glow-primary: 0 0 20px rgba(255, 107, 53, 0.4);
+  --glow-accent: 0 0 20px rgba(0, 212, 170, 0.4);
 }
 
 * {
@@ -951,3 +965,248 @@ body {
 .rotating {
   animation: rotate180 0.3s ease;
 }
+
+
+
+
+
+
+/* Animations */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: var(--glow-primary); }
+  50% { box-shadow: 0 0 30px rgba(255, 107, 53, 0.6); }
+}
+
+.logo svg {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.swap-card {
+  animation: slideIn 0.3s ease-out;
+}
+
+.btn-swap:not(:disabled):hover {
+  box-shadow: var(--glow-primary);
+}
+
+.token-btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.token-input input:focus {
+  color: var(--color-primary);
+}
+
+.swap-arrow-btn:not(:disabled):hover {
+  box-shadow: var(--glow-accent);
+  border-color: var(--color-accent);
+}
+
+.card-header {
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.detail-row {
+  transition: background 0.2s ease;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+}
+.detail-row:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.balance-row {
+  transition: color 0.2s ease;
+}
+.balance-row:hover {
+  color: var(--color-text);
+}
+
+.btn-link {
+  transition: all 0.2s ease;
+}
+.btn-link:hover {
+  transform: scale(1.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* Text Selection */
+::selection {
+  background: rgba(255, 107, 53, 0.3);
+  color: var(--color-text);
+}
+
+/* Focus Ring */
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.header {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.swap-card {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(26, 26, 26, 0.9);
+}
+
+.token-icon {
+  background: var(--gradient-primary);
+  box-shadow: var(--glow-primary);
+}
+
+.status-message.pending {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.status-message.success {
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);
+}
+
+.status-message.error {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.3);
+}
+
+.modal-content {
+  animation: slideIn 0.3s ease-out;
+}
+
+.slippage-btn.active {
+  box-shadow: var(--glow-primary);
+}
+
+.custom-slippage input:focus,
+.deadline-input input:focus {
+  box-shadow: 0 0 10px rgba(255, 107, 53, 0.2);
+}
+
+.footer {
+  background: var(--color-bg-secondary);
+  transition: opacity 0.2s ease;
+}
+.footer:hover {
+  opacity: 0.8;
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+}
+
+.wallet-address {
+  transition: all 0.2s ease;
+}
+.wallet-address:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent);
+}
+
+.icon-btn:hover {
+  box-shadow: var(--glow-accent);
+}
+
+body {
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a1a2e 50%, #0d0d0d 100%);
+  background-attachment: fixed;
+}
+
+.nav-links a {
+  transition: all 0.2s ease;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+}
+.nav-links a:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.token-input-container {
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+.token-input-container:hover {
+  border-color: var(--color-border);
+}
+
+.token-input-container:focus-within {
+  border-color: var(--color-primary);
+}
+
+.swap-details {
+  animation: slideIn 0.2s ease-out;
+}
+
+#price-impact {
+  transition: color 0.2s ease;
+}
+
+.setting-group label {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.slippage-btn:hover:not(.active) {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.wallet-modal-content {
+  box-shadow: 0 25px 80px rgba(255, 107, 53, 0.15);
+}
+
+.wallet-option:active {
+  transform: scale(0.98);
+}
+
+#wc-qr-container img {
+  border: 2px solid var(--color-border);
+}
+
+.main {
+  min-height: calc(100vh - 140px);
+}
+
+@media (max-width: 480px) {
+  .swap-card {
+    border-radius: var(--radius-md);
+  }
+  .token-input input {
+    font-size: 1.25rem;
+  }
+}
+
