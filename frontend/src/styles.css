@@ -1174,3 +1174,7 @@ body {
   font-weight: 500;
   color: var(--color-text);
 }
+
+.slippage-btn:hover:not(.active) {
+  background: rgba(255, 107, 53, 0.1);
+}
