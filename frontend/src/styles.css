@@ -1098,3 +1098,7 @@ button:focus-visible {
 .status-message.error {
   box-shadow: 0 0 15px rgba(239, 68, 68, 0.3);
 }
+
+.modal-content {
+  animation: slideIn 0.3s ease-out;
+}
