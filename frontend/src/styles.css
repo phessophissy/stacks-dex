@@ -1081,3 +1081,8 @@ button:focus-visible {
   -webkit-backdrop-filter: blur(20px);
   background: rgba(26, 26, 26, 0.9);
 }
+
+.token-icon {
+  background: var(--gradient-primary);
+  box-shadow: var(--glow-primary);
+}
