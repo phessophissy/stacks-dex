@@ -1036,3 +1036,10 @@ body {
 .balance-row:hover {
   color: var(--color-text);
 }
+
+.btn-link {
+  transition: all 0.2s ease;
+}
+.btn-link:hover {
+  transform: scale(1.05);
+}
