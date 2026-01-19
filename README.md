@@ -1,4 +1,4 @@
-# Stacks DEX - Minimal AMM
+# ⚡ Stacks DEX - Minimal AMM
 
 A minimal, production-credible decentralized exchange (DEX) on Stacks (Bitcoin L2) implementing a constant-product AMM (x · y = k).
 
