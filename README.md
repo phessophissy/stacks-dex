@@ -81,7 +81,7 @@ Executes swap with:
 | u105 | Token X transfer failed |
 | u106 | Token Y transfer failed |
 
-## Frontend
+## 🖥️ Frontend
 
 ### Wallet Connection Architecture
 
