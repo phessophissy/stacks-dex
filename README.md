@@ -124,7 +124,7 @@ Stacks Wallet (Hiro / Xverse / Leather)
 - Fee display
 - Price impact calculation
 
-## WalletConnect Stacks JSON-RPC Methods
+## 🔗 WalletConnect Stacks JSON-RPC Methods
 
 ### stx_getAddresses
 Get user's Stacks addresses:
