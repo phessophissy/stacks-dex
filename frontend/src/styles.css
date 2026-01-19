@@ -141,7 +141,7 @@ body {
 
 .swap-card {
   width: 100%;
-  max-width: 480px;
+  max-width: 460px;
   background: var(--color-bg-secondary);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
