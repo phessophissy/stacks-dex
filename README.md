@@ -10,7 +10,7 @@ A blazing fast, production-ready decentralized exchange (DEX) on Stacks (Bitcoin
 - **Deadline Protection**: Block height-based expiration
 - **Post-Conditions**: Frontend adds safety checks for user protection
 
-## Architecture
+## 🏗️ Architecture
 
 ```
 stacks-dex/
