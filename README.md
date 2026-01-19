@@ -2,7 +2,7 @@
 
 A blazing fast, production-ready decentralized exchange (DEX) on Stacks (Bitcoin L2) implementing a constant-product AMM (x · y = k).
 
-## Features
+## ✨ Features
 
 - **Constant-Product AMM**: Simple and proven x · y = k formula
 - **0.30% Fee**: Deducted from input, retained in pool
@@ -116,7 +116,7 @@ Stacks Wallet (Hiro / Xverse / Leather)
 - @walletconnect/universal-provider for WalletConnect v2
 - @stacks/transactions for transaction building
 
-### Features
+### ✨ Features
 - Connect/disconnect wallet
 - Real-time quote calculation
 - Configurable slippage tolerance (default: 0.5%)
