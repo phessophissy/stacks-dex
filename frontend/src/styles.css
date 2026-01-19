@@ -54,6 +54,9 @@
   /* Glows */
   --glow-primary: 0 0 20px rgba(255, 107, 53, 0.4);
   --glow-accent: 0 0 20px rgba(0, 212, 170, 0.4);
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.4s ease;
 }
 
 * {
