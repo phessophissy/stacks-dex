@@ -30,7 +30,7 @@ stacks-dex/
 └── Clarinet.toml             # Clarinet configuration
 ```
 
-## Smart Contract
+## 📜 Smart Contract
 
 ### pool.clar
 
