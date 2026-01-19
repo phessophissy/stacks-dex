@@ -70,7 +70,7 @@ body {
   background: var(--color-bg);
   color: var(--color-text);
   min-height: 100vh;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .app {
