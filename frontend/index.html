@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stacks DEX - Fast & Secure Swaps</title>
+  <meta name="description" content="Stacks DEX - Decentralized exchange for swapping tokens on Bitcoin L2 with low fees and instant trades">
+  <meta name="keywords" content="Stacks, DEX, Bitcoin, L2, swap, crypto, decentralized exchange, AMM">
+  <meta name="author" content="Stacks DEX Team">
+  <meta property="og:title" content="Stacks DEX - Fast & Secure Token Swaps">
+  <meta property="og:description" content="Trade tokens securely on the Bitcoin L2 network">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ff6b35">
+  <title>Stacks DEX - Fast & Secure Token Swaps on Bitcoin L2</title>
   <link rel="stylesheet" href="/src/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
@@ -16,7 +23,7 @@
           <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
           <path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
-        <span> Stacks DEX</span>
+        <span>⚡ Stacks DEX</span>
       </div>
       <nav class="nav-links" style="display: flex; gap: 15px; align-items: center;">
         <a href="/" style="color: #f7931a; text-decoration: none; font-weight: bold;">Swap</a>
@@ -38,7 +45,7 @@
       <!-- Swap Card -->
       <div class="swap-card">
         <div class="card-header">
-          <h2> Swap</h2>
+          <h2>🔄 Swap Tokens</h2>
           <button id="settings-btn" class="icon-btn" title="Settings">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="12" cy="12" r="3"/>
@@ -49,12 +56,12 @@
 
         <!-- From Token -->
         <div class="token-input-container">
-          <label> From</label>
+          <label>💰 From</label>
           <div class="token-input">
             <input 
               type="number" 
               id="input-amount" 
-              placeholder="0.0" 
+              placeholder="0.00" 
               min="0" 
               step="any"
             >
@@ -82,12 +89,12 @@
 
         <!-- To Token -->
         <div class="token-input-container">
-          <label> To (estimated)</label>
+          <label>🎯 To (estimated)</label>
           <div class="token-input">
             <input 
               type="number" 
               id="output-amount" 
-              placeholder="0.0" 
+              placeholder="0.00" 
               readonly
             >
             <div class="token-selector">
@@ -139,7 +146,7 @@
       <div id="settings-modal" class="modal hidden">
         <div class="modal-content">
           <div class="modal-header">
-            <h3> Settings</h3>
+            <h3>⚙️ Settings</h3>
             <button id="close-settings" class="icon-btn">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M18 6L6 18M6 6l12 12"/>
@@ -174,7 +181,7 @@
       <div id="wc-modal" class="modal hidden">
         <div class="modal-content wc-modal-content">
           <div class="modal-header">
-            <h3> Connect Wallet</h3>
+            <h3>🔗 Connect Wallet</h3>
             <button id="wc-close" class="icon-btn">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M18 6L6 18M6 6l12 12"/>
@@ -196,7 +203,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p> Built on Stacks (Bitcoin L2) • Constant Product AMM</p>
+      <p>⚡ Built on Stacks (Bitcoin L2) • 🔒 Secure • 💎 Constant Product AMM</p>
     </footer>
   </div>
 

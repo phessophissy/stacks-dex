@@ -1,8 +1,8 @@
-# Stacks DEX - Minimal AMM
+# ⚡ Stacks DEX - Minimal AMM
 
-A minimal, production-credible decentralized exchange (DEX) on Stacks (Bitcoin L2) implementing a constant-product AMM (x · y = k).
+A blazing fast, production-ready decentralized exchange (DEX) on Stacks (Bitcoin L2) implementing a constant-product AMM (x · y = k).
 
-## Features
+## ✨ Features
 
 - **Constant-Product AMM**: Simple and proven x · y = k formula
 - **0.30% Fee**: Deducted from input, retained in pool
@@ -10,7 +10,7 @@ A minimal, production-credible decentralized exchange (DEX) on Stacks (Bitcoin L
 - **Deadline Protection**: Block height-based expiration
 - **Post-Conditions**: Frontend adds safety checks for user protection
 
-## Architecture
+## 🏗️ Architecture
 
 ```
 stacks-dex/
@@ -30,7 +30,7 @@ stacks-dex/
 └── Clarinet.toml             # Clarinet configuration
 ```
 
-## Smart Contract
+## 📜 Smart Contract
 
 ### pool.clar
 
@@ -81,7 +81,7 @@ Executes swap with:
 | u105 | Token X transfer failed |
 | u106 | Token Y transfer failed |
 
-## Frontend
+## 🖥️ Frontend
 
 ### Wallet Connection Architecture
 
@@ -116,7 +116,7 @@ Stacks Wallet (Hiro / Xverse / Leather)
 - @walletconnect/universal-provider for WalletConnect v2
 - @stacks/transactions for transaction building
 
-### Features
+### ✨ Features
 - Connect/disconnect wallet
 - Real-time quote calculation
 - Configurable slippage tolerance (default: 0.5%)
@@ -124,7 +124,7 @@ Stacks Wallet (Hiro / Xverse / Leather)
 - Fee display
 - Price impact calculation
 
-## WalletConnect Stacks JSON-RPC Methods
+## 🔗 WalletConnect Stacks JSON-RPC Methods
 
 ### stx_getAddresses
 Get user's Stacks addresses:

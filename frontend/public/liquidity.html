@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Liquidity Pool - Stacks DEX</title>
+  <title>Liquidity Pools - Provide Liquidity | Stacks DEX</title>
   <style>
     * { box-sizing: border-box; }
-    body { font-family: system-ui; background: #1a1a2e; color: #eee; padding: 20px; margin: 0; }
+    body { font-family: system-ui; background: #0d0d0d; color: #eee; padding: 24px; margin: 0; }
     .container { max-width: 900px; margin: 0 auto; }
-    h1 { color: #f7931a; text-align: center; }
+    h1 { color: #ff6b35; text-align: center; }
     .nav { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; }
-    .nav a { color: #f7931a; text-decoration: none; padding: 10px 20px; border: 1px solid #f7931a; border-radius: 8px; }
-    .nav a:hover { background: #f7931a; color: #000; }
+    .nav a { color: #ff6b35; text-decoration: none; padding: 10px 20px; border: 1px solid #ff6b35; border-radius: 8px; }
+    .nav a:hover { background: #ff6b35; color: #000; }
     
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
     
-    .card { background: #16213e; border-radius: 12px; padding: 20px; }
-    .card h2 { color: #f7931a; margin-top: 0; font-size: 18px; }
+    .card { background: #1a1a1a; border-radius: 16px; padding: 24px; }
+    .card h2 { color: #ff6b35; margin-top: 0; font-size: 18px; }
     .card h3 { color: #aaa; margin: 0 0 15px; font-size: 14px; }
     
     .pool-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .stat { background: #1a1a2e; padding: 12px; border-radius: 8px; }
+    .stat { background: #0d0d0d; padding: 12px; border-radius: 8px; }
     .stat-label { color: #888; font-size: 12px; }
     .stat-value { color: #fff; font-size: 18px; font-weight: bold; }
     .stat-sub { color: #666; font-size: 11px; }
@@ -27,11 +27,11 @@
     .input-group { margin-bottom: 15px; }
     .input-group label { display: block; color: #888; font-size: 12px; margin-bottom: 5px; }
     .input-row { display: flex; gap: 10px; align-items: center; }
-    input { flex: 1; padding: 12px; font-size: 16px; border-radius: 8px; border: 1px solid #333; background: #1a1a2e; color: #eee; }
-    input:focus { outline: none; border-color: #f7931a; }
+    input { flex: 1; padding: 12px; font-size: 16px; border-radius: 8px; border: 1px solid #333; background: #0d0d0d; color: #eee; }
+    input:focus { outline: none; border-color: #ff6b35; }
     .token-badge { background: #333; padding: 8px 12px; border-radius: 8px; font-weight: bold; min-width: 70px; text-align: center; }
     
-    button { background: #f7931a; color: #000; border: none; padding: 14px 24px; font-size: 16px; cursor: pointer; border-radius: 8px; width: 100%; font-weight: bold; }
+    button { background: #ff6b35; color: #000; border: none; padding: 14px 24px; font-size: 16px; cursor: pointer; border-radius: 8px; width: 100%; font-weight: bold; }
     button:hover { background: #ffa500; }
     button:disabled { opacity: 0.5; cursor: not-allowed; }
     
@@ -41,7 +41,7 @@
     .info-value { color: #fff; }
     
     .your-position { background: #1a3d4d; padding: 15px; border-radius: 8px; margin-bottom: 15px; }
-    .your-position h4 { margin: 0 0 10px; color: #f7931a; }
+    .your-position h4 { margin: 0 0 10px; color: #ff6b35; }
     
     .status { padding: 12px; border-radius: 8px; margin: 15px 0; text-align: center; }
     .success { background: #1a4d2e; border: 1px solid #2ecc71; }
@@ -49,19 +49,19 @@
     .pending { background: #4d4d1a; border: 1px solid #f1c40f; }
     
     .tabs { display: flex; gap: 5px; margin-bottom: 15px; }
-    .tab { flex: 1; padding: 10px; text-align: center; background: #1a1a2e; border-radius: 8px; cursor: pointer; }
-    .tab.active { background: #f7931a; color: #000; }
+    .tab { flex: 1; padding: 10px; text-align: center; background: #0d0d0d; border-radius: 8px; cursor: pointer; }
+    .tab.active { background: #ff6b35; color: #000; }
     
     .connect-prompt { text-align: center; padding: 40px; color: #888; }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>🏊 Liquidity Pool</h1>
+    <h1>🌊 Liquidity Pools</h1>
     
     <div class="nav">
       <a href="/">Swap</a>
-      <a href="/liquidity.html" style="background: #f7931a; color: #000;">Liquidity</a>
+      <a href="/liquidity.html" style="background: #ff6b35; color: #000;">Liquidity</a>
     </div>
 
     <div class="grid">
