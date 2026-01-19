@@ -373,7 +373,7 @@ body {
   width: 100%;
   margin-top: var(--spacing-md);
   padding: var(--spacing-md);
-  font-size: 1.125rem;
+  font-size: 1.15rem;
   background: var(--color-primary);
   color: var(--color-bg);
 }
@@ -472,7 +472,7 @@ body {
 }
 
 .modal-header h3 {
-  font-size: 1.125rem;
+  font-size: 1.15rem;
   font-weight: 600;
 }
 
