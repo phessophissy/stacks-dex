@@ -1301,3 +1301,24 @@ body {
   outline: none;
   box-shadow: 0 0 0 2px rgba(255, 107, 53, 0.2);
 }
+
+/* ===== Button Loading State ===== */
+.btn-loading {
+  position: relative;
+  color: transparent !important;
+}
+
+.btn-loading::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
