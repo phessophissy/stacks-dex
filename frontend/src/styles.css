@@ -1289,3 +1289,9 @@ body {
   background: rgba(239, 68, 68, 0.15);
   color: var(--color-error);
 }
+
+/* ===== Card Hover Effects ===== */
+.swap-card:hover {
+  border-color: rgba(255, 107, 53, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
