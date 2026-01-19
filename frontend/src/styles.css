@@ -96,7 +96,7 @@ body {
   display: flex;
   align-items: center;
   gap: var(--spacing-sm);
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   font-weight: 600;
   color: var(--color-primary);
 }
@@ -157,7 +157,7 @@ body {
 }
 
 .card-header h2 {
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   font-weight: 600;
 }
 
@@ -708,7 +708,7 @@ body {
 .wc-modal-header h3 {
   margin: 0;
   color: #fff;
-  font-size: 1.25rem;
+  font-size: 1.375rem;
 }
 
 .wc-close-btn {
@@ -824,7 +824,7 @@ body {
 .wallet-modal-header h3 {
   margin: 0;
   color: #fff;
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   font-weight: 600;
 }
 
@@ -1211,7 +1211,7 @@ body {
     border-radius: var(--radius-md);
   }
   .token-input input {
-    font-size: 1.25rem;
+    font-size: 1.375rem;
   }
 }
 
