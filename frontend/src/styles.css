@@ -41,6 +41,7 @@
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-full: 9999px;
+  --radius-xl: 20px;
   /* Gradients */
   --gradient-primary: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 100%);
   --gradient-accent: linear-gradient(135deg, #00d4aa 0%, #00f5c4 100%);
